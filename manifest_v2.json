@@ -1,0 +1,36 @@
+{
+  "item": {
+    "id": "com.hz12863.enphrase",
+    "restype": "quick_app",
+    "name": "英语词组",
+    "description": "小米手环上的离线英汉词组词典。收录 4443 条高中高频词组，支持英文短语、中文释义双向检索；输入 took、taking 等变形也能还原到 take，不规则动词自动匹配；每条词组附中文释义，支持收藏与最近浏览。完全离线，不联网也能查。",
+    "preview": [
+      "media/prew1.png",
+      "media/prew2.png",
+      "media/prew3.png",
+      "media/prew4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "hz12863",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1.6",
+      "file_name": "downloads/com.hz12863.enphrase.release.1.1.6.rpk",
+      "versionCode": 9
+    },
+    "xmb10nfc": {
+      "version": "1.1.6",
+      "file_name": "downloads/com.hz12863.enphrase.release.1.1.6.rpk",
+      "versionCode": 9
+    }
+  },
+  "ext": {}
+}
